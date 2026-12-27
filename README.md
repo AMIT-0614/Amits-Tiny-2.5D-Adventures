@@ -31,6 +31,21 @@ A stylized low-poly **2.5D arcade platformer** built as a BTech Final Year Proje
 * **Graphics & UI:** Post-Processing Stack, TextMesh Pro, Low-Poly 3D Assets
 
 ## How to Run
-1. Clone or download this repository as a `.zip` file.
-2. Open the project folder in **Unity Hub**.
+
+### Option 1: Play Directly on Windows (No Unity Required)
+Visit the [v1.0 Releases Page](https://github.com "Amit's Tiny 2.5D Adventures v1.0 Release") and choose either download:
+
+* **Quick Launch (Standalone `.exe`):**
+  1. Download **`TINY_ADVENTURE.exe`**.
+  2. Double-click **`TINY_ADVENTURE.exe`** to launch the game immediately.
+* **Full Package (`.zip` Archive):**
+  1. Download **`TINY_ADVENTURE.zip`**.
+  2. Right-click the downloaded `.zip` file, choose **Extract All...**, and open the extracted folder.
+  3. Double-click **`TINYEASY.exe`** (listed as **`TINYEASY`**) to start playing *(keep `TINYEASY_Data`, `MonoBleedingEdge`, and `UnityPlayer.dll` in the same folder)*.
+
+> **Tip:** If Windows Defender SmartScreen shows a security prompt on first launch, click **More info** and then **Run anyway**.
+
+### Option 2: Open Source Code in Unity
+1. Click the green **`<> Code`** button at the top of this repository and select **Download ZIP** (or clone the repo).
+2. Extract the project folder and open it in **Unity Hub**.
 3. Open the main scene inside `Assets/Scenes/` and press **Play** in the Unity Editor.
