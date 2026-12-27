@@ -33,7 +33,7 @@ A stylized low-poly **2.5D arcade platformer** built as a BTech Final Year Proje
 ## How to Run
 
 ### Option 1: Play Directly on Windows (No Unity Required)
-Visit the [v1.0 Releases Page](https://github.com "Amit's Tiny 2.5D Adventures v1.0 Release") and choose either download:
+Visit the [v1.0 Releases Page](https://github.com/AMIT-0614/Amits-Tiny-2.5D-Adventures/releases/tag/v1.0) and choose either download:
 
 * **Quick Launch (Standalone `.exe`):**
   1. Download **`TINY_ADVENTURE.exe`**.
