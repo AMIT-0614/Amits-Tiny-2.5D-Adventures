@@ -42,7 +42,6 @@ Visit the [v1.0 Releases Page](https://github.com/AMIT-0614/Amits-Tiny-2.5D-Adve
   1. Download **`TINY_ADVENTURE.zip`**.
   2. Right-click the downloaded `.zip` file, choose **Extract All...**, and open the extracted folder.
   3. Double-click **`TINYEASY.exe`** (listed as **`TINYEASY`**) to start playing *(keep `TINYEASY_Data`, `MonoBleedingEdge`, and `UnityPlayer.dll` in the same folder)*.
-
 > **Tip:** If Windows Defender SmartScreen shows a security prompt on first launch, click **More info** and then **Run anyway**.
 
 ### Option 2: Open Source Code in Unity
